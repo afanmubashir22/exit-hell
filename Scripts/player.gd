@@ -1,7 +1,7 @@
 extends CharacterBody3D
 
-@export var walk_speed: float = 9.0
-@export var sprint_speed: float = 18.0
+@export var walk_speed: float = 7.0
+@export var sprint_speed: float = 14.0
 @export var jump_velocity: float = 4.5
 @export var mouse_sensitivity: float = 0.003
 
