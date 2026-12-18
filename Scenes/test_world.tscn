@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bd4chd4q562ts"]
+
+[ext_resource type="PackedScene" uid="uid://f5u0lhnh730v" path="res://player.tscn" id="1_au00k"]
+[ext_resource type="PackedScene" uid="uid://b4j3gaas8n7te" path="res://Scenes/energy_bar.tscn" id="2_707cn"]
+
+[node name="Test World" type="Node3D" unique_id=428749588]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=798169299]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.159424, 0, -6.980194)
+use_collision = true
+size = Vector3(34.467773, 1, 41.35309)
+
+[node name="Player" parent="." unique_id=1347810883 instance=ExtResource("1_au00k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8.658178, -0.890265)
+
+[node name="EnergyBar" parent="." unique_id=189296676 instance=ExtResource("2_707cn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.901515, -20.401825)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=457445303]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 12.387789, -6.538951)
+light_energy = 40.0
+omni_range = 168.004

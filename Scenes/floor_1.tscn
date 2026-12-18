@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://cwy25bitl8cce"]
+
+[ext_resource type="PackedScene" uid="uid://f5u0lhnh730v" path="res://player.tscn" id="1_xo4dl"]
+
+[node name="floor 1" type="Node3D" unique_id=602567020]
+
+[node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=842591776]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6526327, 0)
+use_collision = true
+
+[node name="CSGBox3D" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1200748457]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.264691, 0, -1.7894897)
+size = Vector3(34.22099, 5, 39.534)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1344628113]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.254074, 0, 15.161747)
+operation = 2
+size = Vector3(33.641663, 4, 5.5197144)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1398117825]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4967766, 0, 1.8077307)
+operation = 2
+size = Vector3(32.961388, 4, 19.406784)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="CSGCombiner3D" unique_id=231767100]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.631536, 0, 11.927714)
+operation = 2
+size = Vector3(6.852722, 4, 1.5583954)
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="CSGCombiner3D" unique_id=30842139]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.030478, 0.122885704, 13.172796)
+height = 4.708496
+
+[node name="CSGCylinder3D2" type="CSGCylinder3D" parent="CSGCombiner3D" unique_id=781550632]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3472514, 0.122885704, 17.197441)
+height = 4.708496
+
+[node name="CSGCylinder3D3" type="CSGCylinder3D" parent="CSGCombiner3D" unique_id=316032267]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.43497, 0.122885704, 12.937743)
+height = 4.708496
+
+[node name="CSGCylinder3D4" type="CSGCylinder3D" parent="CSGCombiner3D" unique_id=957364718]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.416169, 0.122885704, 6.3913317)
+height = 4.708496
+
+[node name="CSGCylinder3D5" type="CSGCylinder3D" parent="CSGCombiner3D" unique_id=1541195729]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.416169, 0.122885704, -2.2974634)
+height = 4.708496
+
+[node name="CSGCylinder3D6" type="CSGCylinder3D" parent="CSGCombiner3D" unique_id=1636596510]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.3053684, 0.122885704, -2.2974634)
+height = 4.708496
+
+[node name="CSGCylinder3D7" type="CSGCylinder3D" parent="CSGCombiner3D" unique_id=996660477]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.3053684, 0.122885704, 4.0809984)
+height = 4.708496
+
+[node name="Player" parent="." unique_id=1347810883 instance=ExtResource("1_xo4dl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.067715, 4.1518087, 15.25091)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1961029109]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.3944883, 0)
+omni_range = 1966.817

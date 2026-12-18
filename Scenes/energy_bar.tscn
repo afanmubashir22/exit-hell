@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://b4j3gaas8n7te"]
+
+[ext_resource type="Script" uid="uid://cdshaqwuuc4yc" path="res://Scripts/energy_bar.gd" id="1_wo8bj"]
+[ext_resource type="PackedScene" uid="uid://cdp45kvmxixj4" path="res://assets/cold_energy_drink.glb" id="2_mydjc"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_frj1s"]
+size = Vector3(1, 1.612915, 1.3212891)
+
+[node name="EnergyBar" type="StaticBody3D" unique_id=189296676]
+script = ExtResource("1_wo8bj")
+
+[node name="Sketchfab_Scene" parent="." unique_id=1840509232 instance=ExtResource("2_mydjc")]
+transform = Transform3D(0.11253633, 0, 0, 0, 0.11253633, 0, 0, 0, 0.11253633, -10.766803, -0.3330021, 5.255728)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=227451166]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.42999268, 0.16064453)
+shape = SubResource("BoxShape3D_frj1s")
