@@ -1,10 +1,14 @@
 [gd_scene format=3 uid="uid://brkrape3oulf"]
 
 [ext_resource type="Script" uid="uid://bpwvlknxot2ru" path="res://Scripts/sliding_door.gd" id="1_bqict"]
+[ext_resource type="AudioStream" uid="uid://c7l87ciu8oqx4" path="res://assets/freesound_community-sliding-noise-v2-83483.mp3" id="2_nm6k2"]
+[ext_resource type="AudioStream" uid="uid://bo0q5filitgpo" path="res://assets/yodguard-locked-door-4-540180.mp3" id="3_54tb0"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_1lkng"]
+size = Vector3(3.5, 4, 0.4)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_bqict"]
+size = Vector3(3.5534058, 4.028778, 1.306078)
 
 [node name="SlidingDoor" type="StaticBody3D" unique_id=270130053]
 script = ExtResource("1_bqict")
@@ -13,8 +17,11 @@ script = ExtResource("1_bqict")
 mesh = SubResource("BoxMesh_1lkng")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2132768996]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0034484863, 0.030410767, 0.43575191)
 shape = SubResource("BoxShape3D_bqict")
 
 [node name="OpenSound" type="AudioStreamPlayer3D" parent="." unique_id=926450999]
+stream = ExtResource("2_nm6k2")
 
 [node name="LockedSound" type="AudioStreamPlayer3D" parent="." unique_id=20012958]
+stream = ExtResource("3_54tb0")

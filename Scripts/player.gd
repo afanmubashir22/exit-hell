@@ -9,6 +9,7 @@ extends CharacterBody3D
 @export var stamina_drain_rate: float = 5.0
 var stamina: float = 100.0
 var keys: Array[String] = []
+var in_cutscene: bool = false
 @onready var head: Node3D = $Head
 @onready var interact_ray: RayCast3D = $Head/Camera3D/InteractRay
 @onready var sprint_bar: ProgressBar = $HUD/VBoxContainer/SprintBar
@@ -22,6 +23,8 @@ func _ready() -> void:
 func _unhandled_input(event: InputEvent) -> void:
 		if event.is_action_pressed("ui_cancel"):
 				Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+		if in_cutscene:
+						return
 		if event is InputEventMouseButton and event.pressed:
 				if Input.mouse_mode == Input.MOUSE_MODE_VISIBLE:
 						Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
@@ -35,6 +38,10 @@ func _unhandled_input(event: InputEvent) -> void:
 						if target and target.has_method("interact"):
 								target.interact(self)
 func _physics_process(delta: float) -> void:
+		if in_cutscene:
+							velocity = Vector3.ZERO
+							prompt_label.text = ""
+							return
 		update_prompt()
 		
 		if not is_on_floor():
@@ -73,7 +80,8 @@ func restore_stamina(percent: float) -> bool:
 func update_ui() -> void:
 		sprint_bar.value = stamina
 func add_key(key_id: String) -> void:
-		if not keys.has(key_id):
-				keys.append(key_id)
+			if not  keys.has(key_id):
+							keys.append(key_id)
 func has_key(key_id: String) -> bool:
-		return keys.has(key_id)
+			return keys.has(key_id)
+ 

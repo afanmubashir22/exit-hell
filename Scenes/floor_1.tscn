@@ -13,6 +13,10 @@
 [ext_resource type="PackedScene" uid="uid://dki8c1pjngjlg" path="res://assets/wooden_book_shelf__low-poly__game-ready.glb" id="11_p4k87"]
 [ext_resource type="PackedScene" uid="uid://bsmbl2r1py6nq" path="res://assets/low_poly_pot.glb" id="12_dqsex"]
 [ext_resource type="PackedScene" uid="uid://cnd18jh4ajiex" path="res://assets/ceiling_fan.glb" id="13_7o3o1"]
+[ext_resource type="PackedScene" uid="uid://1ojyrxhdq7s2" path="res://assets/wall_clock.glb" id="14_00ghw"]
+[ext_resource type="PackedScene" uid="uid://d0grihjopo2qo" path="res://assets/painting_lowpoly.glb" id="15_e2nuj"]
+[ext_resource type="PackedScene" uid="uid://brkrape3oulf" path="res://Scenes/sliding_door.tscn" id="16_p4k87"]
+[ext_resource type="PackedScene" uid="uid://cb1kn50ojo1fi" path="res://Scenes/key.tscn" id="17_dqsex"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3ropc"]
 albedo_color = Color(0.14767182, 0.14767179, 0.14767179, 1)
@@ -170,6 +174,18 @@ radius = 0.6
 height = 4.708496
 material = SubResource("StandardMaterial3D_p4k87")
 
+[node name="CSGCylinder3D9" type="CSGCylinder3D" parent="CSGCombiner3D" unique_id=1447589240]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.842826, 0.122885704, -0.88198924)
+radius = 0.32470703
+height = 4.708496
+material = SubResource("StandardMaterial3D_p4k87")
+
+[node name="CSGCylinder3D10" type="CSGCylinder3D" parent="CSGCombiner3D" unique_id=282787678]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.842826, 0.122885704, 3.8951104)
+radius = 0.32470703
+height = 4.708496
+material = SubResource("StandardMaterial3D_p4k87")
+
 [node name="CSGBox3D11" type="CSGBox3D" parent="CSGCombiner3D" unique_id=994256507]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.221612, 1.0018997, -29.783503)
 size = Vector3(7.9868164, 2.8026123, 5.751587)
@@ -237,24 +253,36 @@ transform = Transform3D(0.27455276, 0, 0, 0, 0.22657841, 0, 0, 0, 0.27455276, -1
 transform = Transform3D(0.18720938, 0, 2.0299983, 0, 2.0386124, 0, -2.0299983, 0, 0.18720938, -25.119238, 1.6526346, -4.1162467)
 
 [node name="Sketchfab_Scene17" parent="." unique_id=1318865572 instance=ExtResource("11_p4k87")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.397738, 1.8026195, 2.9274447)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.397738, 1.6701608, 3.2000124)
 
 [node name="Sketchfab_Scene18" parent="." unique_id=1987069207 instance=ExtResource("11_p4k87")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.397738, 1.8026195, 5.8470078)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.397738, 1.6711144, 5.8470078)
 
 [node name="Sketchfab_Scene19" parent="." unique_id=84229432 instance=ExtResource("11_p4k87")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.397738, 1.8026195, 8.761517)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.397738, 1.7170684, 8.545573)
 
 [node name="Sketchfab_Scene20" parent="." unique_id=1641107025 instance=ExtResource("12_dqsex")]
 transform = Transform3D(0.4112653, 0, 0, 0, 0.43536985, 0, 0, 0, 0.4112653, -12.139456, 1.6526346, -5.1871867)
 
 [node name="Sketchfab_Scene21" parent="." unique_id=635301007 instance=ExtResource("13_7o3o1")]
-transform = Transform3D(0.01183028, 0, 0, 0, 0.01183028, 0, 0, 0, 0.01183028, -24.46265, -2.9282632, 2.3429604)
+transform = Transform3D(0.01183028, 0, 0, 0, 0.01183028, 0, 0, 0, 0.01183028, -19.811176, -2.8713875, 4.4258804)
 
 [node name="Sketchfab_Scene22" parent="." unique_id=1342679476 instance=ExtResource("13_7o3o1")]
 transform = Transform3D(0.01183028, 0, 0, 0, 0.01183028, 0, 0, 0, 0.01183028, -20.444904, -2.9282632, -7.339474)
 
-[node name="Sketchfab_Scene23" parent="." unique_id=1033530633 instance=ExtResource("13_7o3o1")]
-transform = Transform3D(0.01183028, 0, 0, 0, 0.01183028, 0, 0, 0, 0.01183028, -17.95082, -2.9282632, 2.2540698)
+[node name="Sketchfab_Scene24" parent="." unique_id=1595580708 instance=ExtResource("14_00ghw")]
+transform = Transform3D(0.0034458397, 0, 0, 0, 0.0034458397, 0, 0, 0, 0.0034458397, -16.888794, 4.6507883, -8.503152)
+
+[node name="Sketchfab_Scene23" parent="." unique_id=1602638985 instance=ExtResource("15_e2nuj")]
+transform = Transform3D(0.0064751212, 0, -0.999979, 0, 1, 0, 0.999979, 0, 0.0064751212, -11.851493, 4.337216, 0.10599515)
+
+[node name="Sketchfab_Scene25" parent="." unique_id=1026672949 instance=ExtResource("15_e2nuj")]
+transform = Transform3D(0.013159529, 0, 0.99991333, 0, 1, 0, -0.99991333, 0, 0.013159529, -25.430346, 4.337216, -2.1730158)
+
+[node name="SlidingDoor" parent="." unique_id=270130053 instance=ExtResource("16_p4k87")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.586277, 3.7050633, -26.249979)
+
+[node name="Key" parent="." unique_id=9271573 instance=ExtResource("17_dqsex")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13006538, 1.7480097, -23.285944)
 
 [editable path="Sketchfab_Scene6"]
