@@ -1,11 +1,20 @@
 [gd_scene format=3 uid="uid://cc2fxfp3ihipc"]
 
 [ext_resource type="PackedScene" uid="uid://c2yj0tq77y2k5" path="res://assets/door.glb" id="1_pq4qg"]
+[ext_resource type="Script" uid="uid://hn2jtfwldbyv" path="res://Scripts/teleport_door.gd" id="1_wmmbv"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_wmmbv"]
 size = Vector3(2.3442383, 4.236084, 1.5258789)
 
 [node name="TeleportDoor" type="StaticBody3D" unique_id=481962932]
+script = ExtResource("1_wmmbv")
+floor_title = null
+prompt_text = null
+required_key_id = null
+slide_height = null
+fade_out_duration = null
+title_hold_duration = null
+fade_in_duration = null
 
 [node name="DoorModel" parent="." unique_id=1304478043 instance=ExtResource("1_pq4qg")]
 transform = Transform3D(0.018750831, 0, 0, 0, 0.018750831, 0, 0, 0, 0.018750831, 0, 1.9388177, 0)
