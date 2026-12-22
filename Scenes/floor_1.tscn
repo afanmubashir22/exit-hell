@@ -6,6 +6,13 @@
 [ext_resource type="PackedScene" uid="uid://bkyogvrmm13d5" path="res://assets/door_metal_door_window (1).glb" id="3_3ropc"]
 [ext_resource type="PackedScene" uid="uid://uq7lb30lljy6" path="res://assets/fancy_old_tiled_floor (2).glb" id="3_kmltg"]
 [ext_resource type="PackedScene" uid="uid://bj3j3mnnuyh21" path="res://assets/stairs.glb" id="6_kmltg"]
+[ext_resource type="PackedScene" uid="uid://clvhopop7a5pp" path="res://assets/antique_wooden_desk.glb" id="7_fu5cf"]
+[ext_resource type="PackedScene" uid="uid://10q3ef0p4pxj" path="res://assets/chair.glb" id="8_minx3"]
+[ext_resource type="PackedScene" uid="uid://cy4s30x0udpdt" path="res://assets/industrial_-_locker.glb" id="9_00ghw"]
+[ext_resource type="PackedScene" uid="uid://dltmvvhmg2sxy" path="res://assets/set_of_cardboard_boxes.glb" id="10_e2nuj"]
+[ext_resource type="PackedScene" uid="uid://dki8c1pjngjlg" path="res://assets/wooden_book_shelf__low-poly__game-ready.glb" id="11_p4k87"]
+[ext_resource type="PackedScene" uid="uid://bsmbl2r1py6nq" path="res://assets/low_poly_pot.glb" id="12_dqsex"]
+[ext_resource type="PackedScene" uid="uid://cnd18jh4ajiex" path="res://assets/ceiling_fan.glb" id="13_7o3o1"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3ropc"]
 albedo_color = Color(0.14767182, 0.14767179, 0.14767179, 1)
@@ -111,9 +118,9 @@ size = Vector3(3.5687523, 4, 2.738418)
 material = SubResource("StandardMaterial3D_cqckl")
 
 [node name="CSGBox3D6" type="CSGBox3D" parent="CSGCombiner3D" unique_id=624655239]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.936702, 0, 5.905295)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.363852, 0, 5.905295)
 operation = 2
-size = Vector3(2.5590477, 4, 4.40022)
+size = Vector3(1.2427282, 4, 4.40022)
 material = SubResource("StandardMaterial3D_136ch")
 
 [node name="CSGBox3D8" type="CSGBox3D" parent="CSGCombiner3D" unique_id=663420162]
@@ -198,5 +205,56 @@ transform = Transform3D(0.078887045, 0, 0, 0, 0.0783814, 0, 0, 0, 0.072425544, -
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Sketchfab_Scene6/Sketchfab_model/Collada visual scene group/SketchUp/group_0/Material2/StaticBody3D" unique_id=1477607934]
 shape = SubResource("ConcavePolygonShape3D_kmltg")
+
+[node name="Sketchfab_Scene7" parent="." unique_id=2061149871 instance=ExtResource("7_fu5cf")]
+transform = Transform3D(-0.03339653, 0, -1.3539178, 0, 1.3543296, 0, 1.3539178, 0, -0.03339653, -22.344435, 1.6526349, 9.274384)
+
+[node name="Sketchfab_Scene8" parent="." unique_id=128435536 instance=ExtResource("7_fu5cf")]
+transform = Transform3D(-0.03339653, 0, -1.3539178, 0, 1.3543296, 0, 1.3539178, 0, -0.03339653, -17.718487, 1.6526349, 9.38849)
+
+[node name="Sketchfab_Scene9" parent="." unique_id=1690051075 instance=ExtResource("8_minx3")]
+transform = Transform3D(1.3657413, 0, -0.12551802, 0, 1.3714969, 0, 0.12551802, 0, 1.3657413, -17.43528, 1.6635832, 10.994268)
+
+[node name="Sketchfab_Scene10" parent="." unique_id=1216423396 instance=ExtResource("8_minx3")]
+transform = Transform3D(1.2748681, 0, 0.5056828, 0, 1.3714969, 0, -0.5056828, 0, 1.2748681, -23.252178, 1.6635832, 10.994268)
+
+[node name="Sketchfab_Scene11" parent="." unique_id=1241952137 instance=ExtResource("8_minx3")]
+transform = Transform3D(1.3224317, 0, -0.36356315, 0, 1.3714969, 0, 0.36356315, 0, 1.3224317, -22.160316, 1.6635832, 10.994268)
+
+[node name="Sketchfab_Scene12" parent="." unique_id=224349456 instance=ExtResource("8_minx3")]
+transform = Transform3D(1.175738, 0, 0.70614743, 0, 1.3714969, 0, -0.70614743, 0, 1.175738, -18.655968, 1.6635832, 10.994268)
+
+[node name="Sketchfab_Scene13" parent="." unique_id=58692211 instance=ExtResource("9_00ghw")]
+transform = Transform3D(0.27455276, 0, 0, 0, 0.22657841, 0, 0, 0, 0.27455276, -23.698446, 3.5505323, -7.4061546)
+
+[node name="Sketchfab_Scene14" parent="." unique_id=2140718188 instance=ExtResource("9_00ghw")]
+transform = Transform3D(0.27455276, 0, 0, 0, 0.22657841, 0, 0, 0, 0.27455276, -20.20417, 3.5505323, -7.4061546)
+
+[node name="Sketchfab_Scene15" parent="." unique_id=1740930157 instance=ExtResource("9_00ghw")]
+transform = Transform3D(0.27455276, 0, 0, 0, 0.22657841, 0, 0, 0, 0.27455276, -13.608583, 3.5505323, -7.4061546)
+
+[node name="Sketchfab_Scene16" parent="." unique_id=581163030 instance=ExtResource("10_e2nuj")]
+transform = Transform3D(0.18720938, 0, 2.0299983, 0, 2.0386124, 0, -2.0299983, 0, 0.18720938, -25.119238, 1.6526346, -4.1162467)
+
+[node name="Sketchfab_Scene17" parent="." unique_id=1318865572 instance=ExtResource("11_p4k87")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.397738, 1.8026195, 2.9274447)
+
+[node name="Sketchfab_Scene18" parent="." unique_id=1987069207 instance=ExtResource("11_p4k87")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.397738, 1.8026195, 5.8470078)
+
+[node name="Sketchfab_Scene19" parent="." unique_id=84229432 instance=ExtResource("11_p4k87")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.397738, 1.8026195, 8.761517)
+
+[node name="Sketchfab_Scene20" parent="." unique_id=1641107025 instance=ExtResource("12_dqsex")]
+transform = Transform3D(0.4112653, 0, 0, 0, 0.43536985, 0, 0, 0, 0.4112653, -12.139456, 1.6526346, -5.1871867)
+
+[node name="Sketchfab_Scene21" parent="." unique_id=635301007 instance=ExtResource("13_7o3o1")]
+transform = Transform3D(0.01183028, 0, 0, 0, 0.01183028, 0, 0, 0, 0.01183028, -24.46265, -2.9282632, 2.3429604)
+
+[node name="Sketchfab_Scene22" parent="." unique_id=1342679476 instance=ExtResource("13_7o3o1")]
+transform = Transform3D(0.01183028, 0, 0, 0, 0.01183028, 0, 0, 0, 0.01183028, -20.444904, -2.9282632, -7.339474)
+
+[node name="Sketchfab_Scene23" parent="." unique_id=1033530633 instance=ExtResource("13_7o3o1")]
+transform = Transform3D(0.01183028, 0, 0, 0, 0.01183028, 0, 0, 0, 0.01183028, -17.95082, -2.9282632, 2.2540698)
 
 [editable path="Sketchfab_Scene6"]

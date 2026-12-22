@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://brkrape3oulf"]
+
+[ext_resource type="Script" uid="uid://bpwvlknxot2ru" path="res://Scripts/sliding_door.gd" id="1_bqict"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_1lkng"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bqict"]
+
+[node name="SlidingDoor" type="StaticBody3D" unique_id=270130053]
+script = ExtResource("1_bqict")
+
+[node name="MeshInstance" type="MeshInstance3D" parent="." unique_id=1097741621]
+mesh = SubResource("BoxMesh_1lkng")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2132768996]
+shape = SubResource("BoxShape3D_bqict")
+
+[node name="OpenSound" type="AudioStreamPlayer3D" parent="." unique_id=926450999]
+
+[node name="LockedSound" type="AudioStreamPlayer3D" parent="." unique_id=20012958]

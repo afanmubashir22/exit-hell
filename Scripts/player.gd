@@ -8,7 +8,7 @@ extends CharacterBody3D
 @export var max_stamina: float = 100.00
 @export var stamina_drain_rate: float = 5.0
 var stamina: float = 100.0
-
+var keys: Array[String] = []
 @onready var head: Node3D = $Head
 @onready var interact_ray: RayCast3D = $Head/Camera3D/InteractRay
 @onready var sprint_bar: ProgressBar = $HUD/VBoxContainer/SprintBar
@@ -72,4 +72,8 @@ func restore_stamina(percent: float) -> bool:
 		return true
 func update_ui() -> void:
 		sprint_bar.value = stamina
- 
+func add_key(key_id: String) -> void:
+		if not keys.has(key_id):
+				keys.append(key_id)
+func has_key(key_id: String) -> bool:
+		return keys.has(key_id)

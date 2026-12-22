@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://f5u0lhnh730v"]
 
-[ext_resource type="Script" uid="uid://dlw21s7g60pgw" path="res://scripts/player.gd" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://dlw21s7g60pgw" path="res://Scripts/player.gd" id="1_4flbx"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_sh265"]
 
@@ -17,6 +17,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0)
 
 [node name="InteractRay" type="RayCast3D" parent="Head/Camera3D" unique_id=175931094]
 target_position = Vector3(0, 0, -3)
+collide_with_areas = true
 
 [node name="HUD" type="CanvasLayer" parent="." unique_id=1832545330]
 

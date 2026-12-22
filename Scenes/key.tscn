@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cb1kn50ojo1fi"]
+
+[ext_resource type="Script" uid="uid://boa38xxs30moc" path="res://Scripts/key.gd" id="1_udxw8"]
+[ext_resource type="PackedScene" uid="uid://va0ku14rhwxl" path="res://assets/key_with_tag.glb" id="1_ut0wq"]
+[ext_resource type="AudioStream" uid="uid://b0ywa3iwdo2ob" path="res://assets/freesound_community-item-pick-up-38258.mp3" id="3_brn0f"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_udxw8"]
+
+[node name="Key" type="Area3D" unique_id=9271573]
+script = ExtResource("1_udxw8")
+
+[node name="KeyModle" parent="." unique_id=662613893 instance=ExtResource("1_ut0wq")]
+transform = Transform3D(3.2633595, 0, 0, 0, 3.2633595, 0, 0, 0, 3.2633595, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1282589508]
+shape = SubResource("BoxShape3D_udxw8")
+
+[node name="PickupSound" type="AudioStreamPlayer3D" parent="." unique_id=1520666365]
+stream = ExtResource("3_brn0f")
