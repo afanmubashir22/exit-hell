@@ -17,6 +17,7 @@
 [ext_resource type="PackedScene" uid="uid://d0grihjopo2qo" path="res://assets/painting_lowpoly.glb" id="15_e2nuj"]
 [ext_resource type="PackedScene" uid="uid://brkrape3oulf" path="res://Scenes/sliding_door.tscn" id="16_p4k87"]
 [ext_resource type="PackedScene" uid="uid://cb1kn50ojo1fi" path="res://Scenes/key.tscn" id="17_dqsex"]
+[ext_resource type="PackedScene" uid="uid://cc2fxfp3ihipc" path="res://Scenes/teleport_door.tscn" id="18_dqsex"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3ropc"]
 albedo_color = Color(0.14767182, 0.14767179, 0.14767179, 1)
@@ -284,5 +285,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.586277, 3.7050633, -26.2499
 
 [node name="Key" parent="." unique_id=9271573 instance=ExtResource("17_dqsex")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13006538, 1.7480097, -23.285944)
+
+[node name="TeleportDoor" parent="." unique_id=481962932 node_paths=PackedStringArray("destination") instance=ExtResource("18_dqsex")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7433906, 0)
+destination = NodePath("../Floor2Spawn")
+
+[node name="Floor2Spawn" type="Marker3D" parent="." unique_id=244571801]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.214953, 3.4110503, 5.1233106)
 
 [editable path="Sketchfab_Scene6"]
