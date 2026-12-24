@@ -2,6 +2,9 @@
 
 [ext_resource type="PackedScene" uid="uid://c2yj0tq77y2k5" path="res://assets/door.glb" id="1_pq4qg"]
 [ext_resource type="Script" uid="uid://hn2jtfwldbyv" path="res://Scripts/teleport_door.gd" id="1_wmmbv"]
+[ext_resource type="AudioStream" uid="uid://bjyl14431fqua" path="res://assets/dragon-studio-opening-door-450444.mp3" id="3_1youa"]
+[ext_resource type="AudioStream" uid="uid://b2fqyjtqkf0qq" path="res://assets/mixkit-cinematic-horror-trailer-long-sweep-561.wav" id="4_ttyfu"]
+[ext_resource type="AudioStream" uid="uid://bo0q5filitgpo" path="res://assets/yodguard-locked-door-4-540180.mp3" id="5_k2mtf"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_wmmbv"]
 size = Vector3(2.3442383, 4.236084, 1.5258789)
@@ -17,10 +20,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.057861328, 0.015014648, 0.2
 shape = SubResource("BoxShape3D_wmmbv")
 
 [node name="DoorSound" type="AudioStreamPlayer3D" parent="." unique_id=273155783]
+stream = ExtResource("3_1youa")
 
 [node name="TransitionSound" type="AudioStreamPlayer" parent="." unique_id=904752985]
+stream = ExtResource("4_ttyfu")
 
 [node name="ArrivalSound" type="AudioStreamPlayer" parent="." unique_id=390233971]
+stream = ExtResource("5_k2mtf")
 
 [node name="CutsceneLayer" type="CanvasLayer" parent="." unique_id=1596435092]
 layer = 10

@@ -140,12 +140,12 @@ height = 4.708496
 material = SubResource("StandardMaterial3D_pni4n")
 
 [node name="CSGCylinder3D2" type="CSGCylinder3D" parent="CSGCombiner3D" unique_id=781550632]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3472514, 0.122885704, 17.197441)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3472514, 0.122885704, 17.060038)
 height = 4.708496
 material = SubResource("StandardMaterial3D_6f226")
 
 [node name="CSGCylinder3D3" type="CSGCylinder3D" parent="CSGCombiner3D" unique_id=316032267]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.43497, 0.122885704, 13.0751295)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.43497, 0.122885704, 13.515667)
 height = 4.708496
 material = SubResource("StandardMaterial3D_25q3e")
 
@@ -191,6 +191,11 @@ material = SubResource("StandardMaterial3D_p4k87")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.221612, 1.0018997, -29.783503)
 size = Vector3(7.9868164, 2.8026123, 5.751587)
 material = SubResource("StandardMaterial3D_dqsex")
+
+[node name="CSGBox3D13" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1539882411]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.054413, -0.75341797, 3.4896793)
+operation = 2
+size = Vector3(1.556, 4, 3.073)
 
 [node name="Player" parent="." unique_id=1347810883 instance=ExtResource("1_xo4dl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.067715, 4.1518087, 15.25091)

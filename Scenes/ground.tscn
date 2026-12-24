@@ -1,0 +1,115 @@
+[gd_scene format=3 uid="uid://b6q3l1l2xcn0m"]
+
+[ext_resource type="PackedScene" uid="uid://1wsxnxpgv57d" path="res://assets/concrete_wall_protection (1).glb" id="1_oltiy"]
+[ext_resource type="PackedScene" uid="uid://f5u0lhnh730v" path="res://player.tscn" id="2_02qk3"]
+[ext_resource type="PackedScene" uid="uid://bqebvnuuh5jsm" path="res://assets/dry_dirt.glb" id="3_02qk3"]
+[ext_resource type="PackedScene" uid="uid://3q13lia756vg" path="res://assets/horse_stable_animal.glb" id="4_s6h8e"]
+[ext_resource type="PackedScene" uid="uid://cy481ip7qscjv" path="res://assets/pavement_floor_tiles_pile.glb" id="5_kv0ry"]
+[ext_resource type="PackedScene" uid="uid://c2b3s7hp8murh" path="res://assets/tile_stone_mosaic_floor.glb" id="6_ribny"]
+[ext_resource type="PackedScene" uid="uid://cpg2vhw2qqeu8" path="res://assets/tree.glb" id="7_jjp1w"]
+[ext_resource type="PackedScene" uid="uid://bijdi87pqscqq" path="res://assets/old_church_in_poland.glb" id="8_7iiau"]
+
+[node name="Ground" type="Node3D" unique_id=1671764830]
+
+[node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=813291806]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.6280527, 0)
+use_collision = true
+
+[node name="CSGBox3D12" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1881234739]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.12447, -2.4261868, 3.0006561)
+size = Vector3(105.478, 0.915, 115.497)
+
+[node name="Sketchfab_Scene" parent="." unique_id=1828923436 instance=ExtResource("1_oltiy")]
+transform = Transform3D(7.7636843, 0, 0, 0, 2.407371, 0, 0, 0, 2.9135876, 12.216613, 0.3414278, -51.498436)
+
+[node name="Sketchfab_Scene2" parent="." unique_id=613934795 instance=ExtResource("1_oltiy")]
+transform = Transform3D(-0.008135039, 0, 2.9138927, 0, 2.3568363, 0, -8.631228, 0, -0.0027463047, -32.41451, 0.3414278, 10.758776)
+
+[node name="Sketchfab_Scene3" parent="." unique_id=854846262 instance=ExtResource("1_oltiy")]
+transform = Transform3D(-0.008135039, 0, 2.9138927, 0, 2.4100406, 0, -8.631228, 0, -0.0027463047, 68.64539, 0.3414278, 10.758776)
+
+[node name="Player" parent="." unique_id=1347810883 instance=ExtResource("2_02qk3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 14.709225, 0)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=695269744]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 10.749683, 0)
+light_energy = 20.0
+omni_range = 428.89
+
+[node name="Sketchfab_Scene4" parent="." unique_id=1823398886 instance=ExtResource("3_02qk3")]
+transform = Transform3D(0.007863728, 0, 0, 0, 0.084900916, 0, 0, 0, 0.0064155366, 53.882984, 0.763, -26.892231)
+
+[node name="Sketchfab_Scene8" parent="." unique_id=2045928439 instance=ExtResource("3_02qk3")]
+transform = Transform3D(0.006351863, 0, 0, 0, 0.08935512, 0, 0, 0, 0.0067521185, 46.86595, 0.763, 31.062416)
+
+[node name="Sketchfab_Scene6" parent="." unique_id=653856174 instance=ExtResource("3_02qk3")]
+transform = Transform3D(0.006314953, 0, 0, 0, 0.08883588, 0, 0, 0, 0.0067128823, -8.939621, 0.763, -28.623785)
+
+[node name="Sketchfab_Scene7" parent="." unique_id=1320170112 instance=ExtResource("3_02qk3")]
+transform = Transform3D(0.006314953, 0, 0, 0, 0.08883588, 0, 0, 0, 0.0067128823, -8.939621, 0.763, 30.878078)
+
+[node name="Sketchfab_Scene5" parent="." unique_id=1756104336 instance=ExtResource("4_s6h8e")]
+transform = Transform3D(1.9139919, 0, 0, 0, 1.9139919, 0, 0, 0, 1.9139919, 62.901154, 0.65936613, -41.24817)
+
+[node name="Sketchfab_Scene9" parent="." unique_id=1607373701 instance=ExtResource("4_s6h8e")]
+transform = Transform3D(1.9139919, 0, 0, 0, 1.9139919, 0, 0, 0, 1.9139919, 48.664543, 0.65936613, -41.24817)
+
+[node name="Sketchfab_Scene10" parent="." unique_id=1363665080 instance=ExtResource("5_kv0ry")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 62.89668, 2.2345152, 37.177734)
+
+[node name="Sketchfab_Scene11" parent="." unique_id=736227982 instance=ExtResource("5_kv0ry")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.395412, 2.283743, -39.313625)
+
+[node name="Sketchfab_Scene12" parent="." unique_id=1481428808 instance=ExtResource("5_kv0ry")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.518417, 1.9506893, 26.277134)
+
+[node name="Sketchfab_Scene13" parent="." unique_id=1469534012 instance=ExtResource("5_kv0ry")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.412296, 1.9165201, -11.090633)
+
+[node name="Sketchfab_Scene14" parent="." unique_id=1680376760 instance=ExtResource("5_kv0ry")]
+transform = Transform3D(0.950927, 0, 0.30941534, 0, 1, 0, -0.30941534, 0, 0.950927, -25.143757, 2.4410114, 40.258667)
+
+[node name="Sketchfab_Scene15" parent="." unique_id=363047499 instance=ExtResource("6_ribny")]
+transform = Transform3D(3.956325e-05, 0, 0.09112547, 0, 0.15913549, 0, -0.2518763, 0, 1.4313455e-05, 11.1458235, 0.42901373, 29.531416)
+
+[node name="Sketchfab_Scene18" parent="." unique_id=824606251 instance=ExtResource("6_ribny")]
+transform = Transform3D(0.43754408, 0, 0.00034549864, 0, 0.15913549, 0, -0.0012066045, 0, 0.12528618, 34.67212, 0.45953465, -26.707153)
+
+[node name="Sketchfab_Scene19" parent="." unique_id=1691044929 instance=ExtResource("6_ribny")]
+transform = Transform3D(0.43754408, 0, 0.00034549864, 0, 0.15913549, 0, -0.0012066045, 0, 0.12528618, -16.73888, 0.47990608, -26.707153)
+
+[node name="Sketchfab_Scene16" parent="." unique_id=2143549182 instance=ExtResource("6_ribny")]
+transform = Transform3D(4.457107e-05, 0, 0.091794975, 0, 0.15913549, 0, -0.2837582, 0, 1.4418615e-05, 45.23226, 0.49774075, 36.479435)
+
+[node name="Sketchfab_Scene17" parent="." unique_id=1286008833 instance=ExtResource("6_ribny")]
+transform = Transform3D(4.543654e-05, 0, 0.09370099, 0, 0.15913549, 0, -0.28926814, 0, 1.4718002e-05, 45.181007, 0.456872, 2.7983818)
+
+[node name="Sketchfab_Scene20" parent="." unique_id=1600472014 instance=ExtResource("6_ribny")]
+transform = Transform3D(-0.28916097, 0, -0.0025096764, 0, 0.15913549, 0, 0.008284076, 0, -0.08760185, 27.676762, 0.5048027, 5.286297)
+
+[node name="Sketchfab_Scene21" parent="." unique_id=1260059070 instance=ExtResource("7_jjp1w")]
+transform = Transform3D(9.972312, 0, 0, 0, 9.972312, 0, 0, 0, 9.972312, 20.548988, 12.666458, -43.879143)
+
+[node name="Sketchfab_Scene22" parent="." unique_id=172252147 instance=ExtResource("7_jjp1w")]
+transform = Transform3D(9.972312, 0, 0, 0, 9.972312, 0, 0, 0, 9.972312, 20.548988, 12.666458, -28.952438)
+
+[node name="Sketchfab_Scene23" parent="." unique_id=959207477 instance=ExtResource("7_jjp1w")]
+transform = Transform3D(9.972312, 0, 0, 0, 9.972312, 0, 0, 0, 9.972312, 20.548988, 12.666458, -16.389225)
+
+[node name="Sketchfab_Scene24" parent="." unique_id=2097672506 instance=ExtResource("7_jjp1w")]
+transform = Transform3D(9.972312, 0, 0, 0, 9.972312, 0, 0, 0, 9.972312, 20.548988, 12.666458, -69.24888)
+
+[node name="Sketchfab_Scene25" parent="." unique_id=264666607 instance=ExtResource("7_jjp1w")]
+transform = Transform3D(9.972312, 0, 0, 0, 9.972312, 0, 0, 0, 9.972312, -1.635498, 12.666458, -69.24888)
+
+[node name="Sketchfab_Scene26" parent="." unique_id=884641191 instance=ExtResource("7_jjp1w")]
+transform = Transform3D(9.972312, 0, 0, 0, 9.972312, 0, 0, 0, 9.972312, -1.635498, 12.666458, -46.42033)
+
+[node name="Sketchfab_Scene27" parent="." unique_id=1884833065 instance=ExtResource("7_jjp1w")]
+transform = Transform3D(9.972312, 0, 0, 0, 9.972312, 0, 0, 0, 9.972312, -1.635498, 12.666458, -37.085873)
+
+[node name="Sketchfab_Scene28" parent="." unique_id=2052407054 instance=ExtResource("7_jjp1w")]
+transform = Transform3D(9.972312, 0, 0, 0, 9.972312, 0, 0, 0, 9.972312, -1.635498, 12.666458, -26.89825)
+
+[node name="Sketchfab_Scene29" parent="." unique_id=1833435898 instance=ExtResource("8_7iiau")]
+transform = Transform3D(0.010319341, 0, -0.00061344344, 0, 0.010337557, 0, 0.00061344344, 0, 0.010319341, -24.462465, -1.1247535, 0.49239445)
