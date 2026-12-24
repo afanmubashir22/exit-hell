@@ -10,14 +10,19 @@ extends CharacterBody3D
 var stamina: float = 100.0
 var keys: Array[String] = []
 var in_cutscene: bool = false
+var has_flashlight: bool = false
 @onready var head: Node3D = $Head
 @onready var interact_ray: RayCast3D = $Head/Camera3D/InteractRay
 @onready var sprint_bar: ProgressBar = $HUD/VBoxContainer/SprintBar
 @onready var prompt_label: Label = $HUD/PromptLabel
+@onready var hand_flashlight: Node3D = $Head/Camera3D/Hand/Flashlight
+@onready var flashlight_beam: SpotLight3D = $Head/Camera3D/Hand/Flashlight/SpotLight3D
 
 func _ready() -> void:
 		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 		sprint_bar.max_value = max_stamina
+		hand_flashlight.visible = Global.has_flashlight
+		flashlight_beam.visible = Global.has_flashlight and Global.flashlight_on
 		update_ui()
 		
 func _unhandled_input(event: InputEvent) -> void:
@@ -37,6 +42,9 @@ func _unhandled_input(event: InputEvent) -> void:
 						var target = interact_ray.get_collider()
 						if target and target.has_method("interact"):
 								target.interact(self)
+		if event.is_action_pressed("toggle_flashlight") and has_flashlight:
+				Global.flashlight_on = not Global.flashlight_on
+				flashlight_beam.visible = not flashlight_beam.visible
 func _physics_process(delta: float) -> void:
 		if in_cutscene:
 							velocity = Vector3.ZERO
@@ -84,4 +92,10 @@ func add_key(key_id: String) -> void:
 							keys.append(key_id)
 func has_key(key_id: String) -> bool:
 			return keys.has(key_id)
+			
+func pickup_flashlight() -> void:
+		has_flashlight = true
+		hand_flashlight.visible = true
+		flashlight_beam.visible = true
+	
  

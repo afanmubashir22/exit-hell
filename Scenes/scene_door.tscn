@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://c6od2frlcfjgb"]
+
+[ext_resource type="PackedScene" uid="uid://bkyogvrmm13d5" path="res://assets/door_metal_door_window (1).glb" id="1_eqfu8"]
+[ext_resource type="Script" uid="uid://b3cw2byk840jc" path="res://Scripts/scene_door.gd" id="1_keath"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_keath"]
+size = Vector3(6.039612, 5.4223633, 3.5522578)
+
+[node name="SceneDoor" type="StaticBody3D" unique_id=896350413]
+constant_linear_velocity = Vector3(0, 0, -0.235)
+script = ExtResource("1_keath")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=320039283]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.60336304, 1.0281372, -2.2751288)
+shape = SubResource("BoxShape3D_keath")
+
+[node name="Sketchfab_Scene" parent="." unique_id=1298386137 instance=ExtResource("1_eqfu8")]
+transform = Transform3D(0.016295591, 0, 0, 0, 0.016295591, 0, 0, 0, 0.016295591, 0.31148505, -1.7527112, -2.0238338)

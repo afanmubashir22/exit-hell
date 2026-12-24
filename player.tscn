@@ -1,23 +1,41 @@
 [gd_scene format=3 uid="uid://f5u0lhnh730v"]
 
 [ext_resource type="Script" uid="uid://dlw21s7g60pgw" path="res://Scripts/player.gd" id="1_4flbx"]
+[ext_resource type="PackedScene" uid="uid://wqylp8xf4i3g" path="res://assets/flashlight.glb" id="2_onrkg"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_sh265"]
+height = 2.442627
 
 [node name="Player" type="CharacterBody3D" unique_id=1347810883]
 script = ExtResource("1_4flbx")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1504132380]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05090332, 0)
 shape = SubResource("CapsuleShape3D_sh265")
 
 [node name="Head" type="Node3D" parent="." unique_id=2010409721]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.78839374, 0)
 
 [node name="Camera3D" type="Camera3D" parent="Head" unique_id=1146989072]
 
 [node name="InteractRay" type="RayCast3D" parent="Head/Camera3D" unique_id=175931094]
 target_position = Vector3(0, 0, -3)
 collide_with_areas = true
+
+[node name="Hand" type="Node3D" parent="Head/Camera3D" unique_id=1783656870]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.35, -0.85, -0.5)
+
+[node name="Flashlight" type="Node3D" parent="Head/Camera3D/Hand" unique_id=912002163]
+
+[node name="Sketchfab_Scene" parent="Head/Camera3D/Hand/Flashlight" unique_id=408384174 instance=ExtResource("2_onrkg")]
+transform = Transform3D(-1.1997272, 0, 2.2174609, 0, 2.7430325, 0, -2.2174609, 0, -1.1997272, -0.585947, 0.5324807, 0.13369262)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Head/Camera3D/Hand/Flashlight" unique_id=275924296]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.47677064, 0.56686676, -0.10509056)
+light_energy = 8.0
+shadow_enabled = true
+spot_range = 40.0
+spot_angle = 35.0
 
 [node name="HUD" type="CanvasLayer" parent="." unique_id=1832545330]
 

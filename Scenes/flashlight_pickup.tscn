@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cibhwtyk7xcpk"]
+
+[ext_resource type="Script" uid="uid://njxm2nx0tbey" path="res://Scripts/flashlight_pickup.gd" id="1_k02df"]
+[ext_resource type="PackedScene" uid="uid://wqylp8xf4i3g" path="res://assets/flashlight.glb" id="1_piwje"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_k02df"]
+size = Vector3(0.78964996, 0.6371689, 0.78208923)
+
+[node name="FlashlightPickup" type="StaticBody3D" unique_id=473871905]
+script = ExtResource("1_k02df")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1084895692]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.052295566, 0.1099205, 0.007220149)
+shape = SubResource("BoxShape3D_k02df")
+
+[node name="Sketchfab_Scene" parent="." unique_id=408384174 instance=ExtResource("1_piwje")]
+transform = Transform3D(4.867725, 0, 0, 0, 4.867725, 0, 0, 0, 4.867725, 0, 0, 0)

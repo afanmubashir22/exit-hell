@@ -18,6 +18,8 @@
 [ext_resource type="PackedScene" uid="uid://brkrape3oulf" path="res://Scenes/sliding_door.tscn" id="16_p4k87"]
 [ext_resource type="PackedScene" uid="uid://cb1kn50ojo1fi" path="res://Scenes/key.tscn" id="17_dqsex"]
 [ext_resource type="PackedScene" uid="uid://cc2fxfp3ihipc" path="res://Scenes/teleport_door.tscn" id="18_dqsex"]
+[ext_resource type="PackedScene" uid="uid://cibhwtyk7xcpk" path="res://Scenes/flashlight_pickup.tscn" id="19_7o3o1"]
+[ext_resource type="PackedScene" uid="uid://c6od2frlcfjgb" path="res://Scenes/scene_door.tscn" id="20_12lo1"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3ropc"]
 albedo_color = Color(0.14767182, 0.14767179, 0.14767179, 1)
@@ -123,9 +125,9 @@ size = Vector3(3.5687523, 4, 2.738418)
 material = SubResource("StandardMaterial3D_cqckl")
 
 [node name="CSGBox3D6" type="CSGBox3D" parent="CSGCombiner3D" unique_id=624655239]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.363852, 0, 5.905295)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.176487, 0, 5.905295)
 operation = 2
-size = Vector3(1.2427282, 4, 4.40022)
+size = Vector3(1.6174579, 4, 4.40022)
 material = SubResource("StandardMaterial3D_136ch")
 
 [node name="CSGBox3D8" type="CSGBox3D" parent="CSGCombiner3D" unique_id=663420162]
@@ -193,9 +195,9 @@ size = Vector3(7.9868164, 2.8026123, 5.751587)
 material = SubResource("StandardMaterial3D_dqsex")
 
 [node name="CSGBox3D13" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1539882411]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.054413, -0.75341797, 3.4896793)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.054413, -0.71868896, 3.446863)
 operation = 2
-size = Vector3(1.556, 4, 3.073)
+size = Vector3(1.556, 4.069458, 3.4254766)
 
 [node name="Player" parent="." unique_id=1347810883 instance=ExtResource("1_xo4dl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.067715, 4.1518087, 15.25091)
@@ -292,10 +294,16 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.586277, 3.7050633, -26.2499
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13006538, 1.7480097, -23.285944)
 
 [node name="TeleportDoor" parent="." unique_id=481962932 node_paths=PackedStringArray("destination") instance=ExtResource("18_dqsex")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7433906, 0)
+transform = Transform3D(0.80492693, 0, 0, 0, 0.80492693, 0, 0, 0, 0.80492693, 0, 3.3456001, 0)
 destination = NodePath("../Floor2Spawn")
 
 [node name="Floor2Spawn" type="Marker3D" parent="." unique_id=244571801]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.214953, 3.4110503, 5.1233106)
+
+[node name="FlashlightPickup" parent="." unique_id=473871905 instance=ExtResource("19_7o3o1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.811482, 4.558079)
+
+[node name="SceneDoor" parent="." unique_id=896350413 instance=ExtResource("20_12lo1")]
+transform = Transform3D(0.009776324, 0, -0.5634677, 0, 0.5635525, 0, 0.5634677, 0, 0.009776324, 20.926783, 2.6783302, 3.3201258)
 
 [editable path="Sketchfab_Scene6"]

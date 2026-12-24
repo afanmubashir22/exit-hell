@@ -14,6 +14,7 @@
 [ext_resource type="PackedScene" uid="uid://c0ieq66r82h1f" path="res://assets/cemetery_angel_-_furey.glb" id="12_o2xhn"]
 [ext_resource type="PackedScene" uid="uid://qnouy45bcsy3" path="res://assets/victorian_street_lamp.glb" id="13_1u5gw"]
 [ext_resource type="PackedScene" uid="uid://cucvyih3i8r13" path="res://Scenes/blinking_light.tscn" id="14_2r5v0"]
+[ext_resource type="PackedScene" uid="uid://c6od2frlcfjgb" path="res://Scenes/scene_door.tscn" id="15_o2xhn"]
 
 [sub_resource type="Environment" id="Environment_2r5v0"]
 volumetric_fog_enabled = true
@@ -232,3 +233,8 @@ max_energy = 5.0
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=586302949]
 environment = SubResource("Environment_2r5v0")
+
+[node name="SceneDoor" parent="." unique_id=896350413 instance=ExtResource("15_o2xhn")]
+transform = Transform3D(-0.99859923, 0, -0.052911032, 0, 1, 0, 0.052911032, 0, -0.99859923, 0, 2.444046, 57.512657)
+target_scene = "uid://cwy25bitl8cce"
+prompt_text = "Press [E]  to enter house"
