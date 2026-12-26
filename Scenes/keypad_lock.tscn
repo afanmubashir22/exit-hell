@@ -1,0 +1,139 @@
+[gd_scene format=3 uid="uid://cqol06wqa6dni"]
+
+[ext_resource type="PackedScene" uid="uid://b7kloe2y5q1np" path="res://assets/cc0_-_keypad_door_lock.glb" id="1_ift6p"]
+[ext_resource type="Script" uid="uid://bgvysyeovpdjc" path="res://Scripts/keypad_ui.gd" id="2_oa6sd"]
+[ext_resource type="AudioStream" uid="uid://b7y56slmwm4fc" path="res://assets/mr_berrydev-single-keypad-beep-433456.mp3" id="3_paow1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_614jv"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6s4dq"]
+bg_color = Color(0.101960786, 0.10980392, 0.1254902, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.22745098, 0.24705882, 0.2784314, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gjdxf"]
+bg_color = Color(0.043137256, 0.101960786, 0.07058824, 1)
+
+[node name="KeypadLock" type="StaticBody3D" unique_id=765089848]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=243754281]
+shape = SubResource("BoxShape3D_614jv")
+
+[node name="KeypadModel" parent="." unique_id=433166751 instance=ExtResource("1_ift6p")]
+transform = Transform3D(2.408319, 0, 0, 0, 2.408319, 0, 0, 0, 2.408319, 0, 0, 0)
+
+[node name="StatusLight" type="OmniLight3D" parent="." unique_id=2128386678]
+light_color = Color(1, 0, 0, 1)
+light_energy = 0.5
+omni_range = 1.5
+
+[node name="KeypadUI" type="CanvasLayer" parent="." unique_id=384795917]
+script = ExtResource("2_oa6sd")
+correct_code = null
+
+[node name="ColorRect" type="ColorRect" parent="KeypadUI" unique_id=1277739698]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5882353)
+
+[node name="Panel" type="PanelContainer" parent="KeypadUI" unique_id=531711514]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -29.5
+offset_top = -22.5
+offset_right = 29.5
+offset_bottom = 22.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_6s4dq")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="KeypadUI/Panel" unique_id=1285679941]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="DisplayScreen" type="Label" parent="KeypadUI/Panel/VBoxContainer" unique_id=924725469]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.3019608, 1, 0.53333336, 1)
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_gjdxf")
+horizontal_alignment = 1
+
+[node name="GridContainer" type="GridContainer" parent="KeypadUI/Panel/VBoxContainer" unique_id=1391197171]
+layout_mode = 2
+columns = 3
+
+[node name="Button" type="Button" parent="KeypadUI/Panel/VBoxContainer/GridContainer" unique_id=1847244768]
+custom_minimum_size = Vector2(65, 65)
+layout_mode = 2
+text = "1"
+
+[node name="Button2" type="Button" parent="KeypadUI/Panel/VBoxContainer/GridContainer" unique_id=2020870465]
+custom_minimum_size = Vector2(65, 65)
+layout_mode = 2
+text = "2"
+
+[node name="Button3" type="Button" parent="KeypadUI/Panel/VBoxContainer/GridContainer" unique_id=1819283696]
+custom_minimum_size = Vector2(65, 65)
+layout_mode = 2
+text = "3"
+
+[node name="Button4" type="Button" parent="KeypadUI/Panel/VBoxContainer/GridContainer" unique_id=1205322058]
+custom_minimum_size = Vector2(65, 65)
+layout_mode = 2
+text = "4"
+
+[node name="Button5" type="Button" parent="KeypadUI/Panel/VBoxContainer/GridContainer" unique_id=232211759]
+custom_minimum_size = Vector2(65, 65)
+layout_mode = 2
+text = "5"
+
+[node name="Button6" type="Button" parent="KeypadUI/Panel/VBoxContainer/GridContainer" unique_id=1322413810]
+custom_minimum_size = Vector2(65, 65)
+layout_mode = 2
+text = "6"
+
+[node name="Button7" type="Button" parent="KeypadUI/Panel/VBoxContainer/GridContainer" unique_id=1585794640]
+custom_minimum_size = Vector2(65, 65)
+layout_mode = 2
+text = "7"
+
+[node name="Button8" type="Button" parent="KeypadUI/Panel/VBoxContainer/GridContainer" unique_id=661059469]
+custom_minimum_size = Vector2(65, 65)
+layout_mode = 2
+text = "8"
+
+[node name="Button9" type="Button" parent="KeypadUI/Panel/VBoxContainer/GridContainer" unique_id=1284734759]
+custom_minimum_size = Vector2(65, 65)
+layout_mode = 2
+text = "9"
+
+[node name="Button10" type="Button" parent="KeypadUI/Panel/VBoxContainer/GridContainer" unique_id=28930204]
+custom_minimum_size = Vector2(65, 65)
+layout_mode = 2
+text = "CLR"
+
+[node name="Button11" type="Button" parent="KeypadUI/Panel/VBoxContainer/GridContainer" unique_id=664947398]
+custom_minimum_size = Vector2(65, 65)
+layout_mode = 2
+text = "0"
+
+[node name="Button12" type="Button" parent="KeypadUI/Panel/VBoxContainer/GridContainer" unique_id=1605633792]
+custom_minimum_size = Vector2(65, 65)
+layout_mode = 2
+text = "ENT"
+
+[node name="UnlockBeep" type="AudioStreamPlayer" parent="KeypadUI" unique_id=1732824912]
+stream = ExtResource("3_paow1")

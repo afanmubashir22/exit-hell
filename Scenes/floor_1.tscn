@@ -73,7 +73,7 @@ albedo_texture = ExtResource("1_ljw3i")
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dqsex"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_j2rcy"]
-size = Vector3(4.1022415, 3.2758179, 3.4449387)
+size = Vector3(3.8401356, 2.2990417, 3.113967)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pjaai"]
 albedo_color = Color(0.021434635, 0.021434637, 0.021434627, 1)
@@ -135,9 +135,9 @@ size = Vector3(20.60601, 8.324951, 3.991881)
 material = SubResource("StandardMaterial3D_cqckl")
 
 [node name="CSGBox3D10" type="CSGBox3D" parent="CSGCombiner3D" unique_id=836019331]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.517811, 0, -26.59921)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.558973, 0, -26.59921)
 operation = 2
-size = Vector3(3.5687523, 4, 2.738418)
+size = Vector3(3.4864264, 4, 2.738418)
 material = SubResource("StandardMaterial3D_cqckl")
 
 [node name="CSGBox3D6" type="CSGBox3D" parent="CSGCombiner3D" unique_id=624655239]
@@ -224,7 +224,7 @@ light_energy = 8.0
 omni_range = 1000.0
 
 [node name="SlidingDoor" parent="." unique_id=270130053 instance=ExtResource("16_p4k87")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.586277, 3.7050633, -26.249979)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.503385, 3.7050633, -26.249979)
 
 [node name="Key" parent="." unique_id=9271573 instance=ExtResource("17_dqsex")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13006538, 1.7480097, -23.285944)
@@ -251,7 +251,7 @@ linked_door = NodePath("../GeneratorDoor")
 transform = Transform3D(0.022539794, 0, 0, 0, 0.022539794, 0, 0, 0, 0.022539794, 2.310615, 2.529203, -6.934641)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Generator" unique_id=1970251346]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2890215, 3.651533, -6.147826)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.406355, 3.1631448, -6.313312)
 shape = SubResource("BoxShape3D_j2rcy")
 
 [node name="EngineSound" type="AudioStreamPlayer3D" parent="Generator" unique_id=1636321165]
