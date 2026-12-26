@@ -9,6 +9,7 @@ size = Vector3(6.039612, 5.4223633, 3.5522578)
 [node name="SceneDoor" type="StaticBody3D" unique_id=896350413]
 constant_linear_velocity = Vector3(0, 0, -0.235)
 script = ExtResource("1_keath")
+target_scene = "uid://b6q3l1l2xcn0m"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=320039283]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.60336304, 1.0281372, -2.2751288)

@@ -1,12 +1,16 @@
 extends StaticBody3D
 
+func _ready() -> void:
+		if Global.has_flashlight:
+				queue_free()
+				
 func get_prompt(player) -> String:
-		if player.has_flashlight:
+		if Global.has_flashlight:
 				return ""
 		return "Press [E] to pick up"
 		
 func interact(player) -> void:
-		if not player.has_flashlight:
+		if not Global.has_flashlight:
 				player.pickup_flashlight()
 				queue_free()
 	

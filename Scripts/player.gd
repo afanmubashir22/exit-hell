@@ -8,9 +8,10 @@ extends CharacterBody3D
 @export var max_stamina: float = 100.00
 @export var stamina_drain_rate: float = 5.0
 var stamina: float = 100.0
-var keys: Array[String] = []
+
 var in_cutscene: bool = false
-var has_flashlight: bool = false
+
+
 @onready var head: Node3D = $Head
 @onready var interact_ray: RayCast3D = $Head/Camera3D/InteractRay
 @onready var sprint_bar: ProgressBar = $HUD/VBoxContainer/SprintBar
@@ -25,6 +26,12 @@ func _ready() -> void:
 		flashlight_beam.visible = Global.has_flashlight and Global.flashlight_on
 		update_ui()
 		
+		if Global.next_spawn_name != "":
+				var spawn_point = get_tree().current_scene.find_child(Global.next_spawn_name, true, false)
+				if spawn_point:
+						global_position = spawn_point.global_position
+						rotation.y = spawn_point.rotation.y
+				Global.next_spawn_name = ""
 func _unhandled_input(event: InputEvent) -> void:
 		if event.is_action_pressed("ui_cancel"):
 				Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
@@ -42,9 +49,9 @@ func _unhandled_input(event: InputEvent) -> void:
 						var target = interact_ray.get_collider()
 						if target and target.has_method("interact"):
 								target.interact(self)
-		if event.is_action_pressed("toggle_flashlight") and has_flashlight:
+		if event.is_action_pressed("toggle_flashlight") and Global.has_flashlight:
 				Global.flashlight_on = not Global.flashlight_on
-				flashlight_beam.visible = not flashlight_beam.visible
+				flashlight_beam.visible = Global.flashlight_on
 func _physics_process(delta: float) -> void:
 		if in_cutscene:
 							velocity = Vector3.ZERO
@@ -88,14 +95,16 @@ func restore_stamina(percent: float) -> bool:
 func update_ui() -> void:
 		sprint_bar.value = stamina
 func add_key(key_id: String) -> void:
-			if not  keys.has(key_id):
-							keys.append(key_id)
+			if not Global.keys.has(key_id):
+							Global.keys.append(key_id)
 func has_key(key_id: String) -> bool:
-			return keys.has(key_id)
+			return Global.keys.has(key_id)
 			
 func pickup_flashlight() -> void:
-		has_flashlight = true
+		Global.has_flashlight = true
+		Global.flashlight_on = true
 		hand_flashlight.visible = true
 		flashlight_beam.visible = true
-	
+		
+
  
