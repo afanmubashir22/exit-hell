@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://482hxm6dklyv"]
+
+[ext_resource type="Script" uid="uid://cmdbpfdsdfdyj" path="res://Scripts/vent.gd" id="1_xistq"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e0cf5"]
+
+[node name="Vent" type="StaticBody3D" unique_id=1260534969]
+script = ExtResource("1_xistq")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=409795405]
+shape = SubResource("BoxShape3D_e0cf5")
+
+[node name="OpenSound" type="AudioStreamPlayer3D" parent="." unique_id=473343632]
+
+[node name="LockedSound" type="AudioStreamPlayer3D" parent="." unique_id=309401230]

@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://ch1yxw0tv3jgh"]
+
+[ext_resource type="Script" uid="uid://5qmrvj26trtb" path="res://Scripts/screwdriver.gd" id="1_xnkol"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jwx61"]
+
+[node name="Screwdriver" type="StaticBody3D" unique_id=602897136]
+script = ExtResource("1_xnkol")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1028181111]
+shape = SubResource("BoxShape3D_jwx61")
+
+[node name="PickupSound" type="AudioStreamPlayer3D" parent="." unique_id=2081711014]
