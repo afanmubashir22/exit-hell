@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cv5ad138uykvf"]
+
+[ext_resource type="PackedScene" uid="uid://bsvyqrf8bir0m" path="res://assets/prison_cell_door.glb" id="1_fo3wt"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gklgo"]
+size = Vector3(3.9210205, 3.019638, 0.22460938)
+
+[node name="KeypadDoor" type="Node3D" unique_id=569381270]
+
+[node name="DoorModle" parent="." unique_id=1955927837 instance=ExtResource("1_fo3wt")]
+transform = Transform3D(1.1487808, 0, 0, 0, 1.1487808, 0, 0, 0, 1.1487808, 0, 0, 0)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="DoorModle" unique_id=1514746118]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DoorModle/StaticBody3D" unique_id=11621600]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0021362097, 1.5220718, -0.0419922)
+shape = SubResource("BoxShape3D_gklgo")
+
+[node name="OpenSound" type="AudioStreamPlayer3D" parent="." unique_id=708617851]

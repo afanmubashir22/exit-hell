@@ -1,10 +1,11 @@
 [gd_scene format=3 uid="uid://cqol06wqa6dni"]
 
-[ext_resource type="PackedScene" uid="uid://b7kloe2y5q1np" path="res://assets/cc0_-_keypad_door_lock.glb" id="1_ift6p"]
+[ext_resource type="PackedScene" uid="uid://hcup3kokem7m" path="res://assets/low_poly_panel_code__keypad.glb" id="1_oa6sd"]
 [ext_resource type="Script" uid="uid://bgvysyeovpdjc" path="res://Scripts/keypad_ui.gd" id="2_oa6sd"]
 [ext_resource type="AudioStream" uid="uid://b7y56slmwm4fc" path="res://assets/mr_berrydev-single-keypad-beep-433456.mp3" id="3_paow1"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_614jv"]
+size = Vector3(1, 2.6942139, 2.118805)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6s4dq"]
 bg_color = Color(0.101960786, 0.10980392, 0.1254902, 1)
@@ -24,10 +25,11 @@ bg_color = Color(0.043137256, 0.101960786, 0.07058824, 1)
 [node name="KeypadLock" type="StaticBody3D" unique_id=765089848]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=243754281]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.46417236, 0.55940247)
 shape = SubResource("BoxShape3D_614jv")
 
-[node name="KeypadModel" parent="." unique_id=433166751 instance=ExtResource("1_ift6p")]
-transform = Transform3D(2.408319, 0, 0, 0, 2.408319, 0, 0, 0, 2.408319, 0, 0, 0)
+[node name="KeypadModel2" parent="." unique_id=533565459 instance=ExtResource("1_oa6sd")]
+transform = Transform3D(0.02109041, 0, 0, 0, 0.02109041, 0, 0, 0, 0.02109041, 0, 0, 0)
 
 [node name="StatusLight" type="OmniLight3D" parent="." unique_id=2128386678]
 light_color = Color(1, 0, 0, 1)
@@ -36,7 +38,6 @@ omni_range = 1.5
 
 [node name="KeypadUI" type="CanvasLayer" parent="." unique_id=384795917]
 script = ExtResource("2_oa6sd")
-correct_code = null
 
 [node name="ColorRect" type="ColorRect" parent="KeypadUI" unique_id=1277739698]
 anchors_preset = 15

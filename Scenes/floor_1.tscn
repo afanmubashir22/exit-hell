@@ -23,6 +23,8 @@
 [ext_resource type="Script" uid="uid://ci310vgk3uvxa" path="res://Scripts/generator.gd" id="21_otdp8"]
 [ext_resource type="PackedScene" uid="uid://sbba4kw2ykrm" path="res://assets/generator_lp.glb" id="22_pjaai"]
 [ext_resource type="AudioStream" uid="uid://xelk2b234epu" path="res://assets/freesound_community-small-diesel-generator-61728.mp3" id="23_pjaai"]
+[ext_resource type="PackedScene" uid="uid://cv5ad138uykvf" path="res://Scenes/keypad_door.tscn" id="24_7wmps"]
+[ext_resource type="PackedScene" uid="uid://cqol06wqa6dni" path="res://Scenes/keypad_lock.tscn" id="25_kr75h"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3ropc"]
 albedo_color = Color(0.14767182, 0.14767179, 0.14767179, 1)
@@ -73,7 +75,7 @@ albedo_texture = ExtResource("1_ljw3i")
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dqsex"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_j2rcy"]
-size = Vector3(3.8401356, 2.2990417, 3.113967)
+size = Vector3(2.474072, 2.910841, 2.0494878)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pjaai"]
 albedo_color = Color(0.021434635, 0.021434637, 0.021434627, 1)
@@ -141,9 +143,9 @@ size = Vector3(3.4864264, 4, 2.738418)
 material = SubResource("StandardMaterial3D_cqckl")
 
 [node name="CSGBox3D6" type="CSGBox3D" parent="CSGCombiner3D" unique_id=624655239]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.176487, 0, 5.905295)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.176487, -0.27148438, 5.6537476)
 operation = 2
-size = Vector3(1.6174579, 4, 4.40022)
+size = Vector3(1.6174579, 3.4570313, 4.279132)
 material = SubResource("StandardMaterial3D_136ch")
 
 [node name="CSGBox3D8" type="CSGBox3D" parent="CSGCombiner3D" unique_id=663420162]
@@ -210,11 +212,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.221612, 1.0018997, -29.783
 size = Vector3(7.9868164, 2.8026123, 5.751587)
 material = SubResource("StandardMaterial3D_dqsex")
 
-[node name="CSGBox3D13" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1539882411]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.054413, -0.71868896, 3.446863)
-operation = 2
-size = Vector3(1.556, 4.069458, 3.4254766)
-
 [node name="Player" parent="." unique_id=1347810883 instance=ExtResource("1_xo4dl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.067715, 4.1518087, 15.25091)
 
@@ -230,17 +227,17 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.503385, 3.7050633, -26.2499
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13006538, 1.7480097, -23.285944)
 
 [node name="TeleportDoor" parent="." unique_id=481962932 node_paths=PackedStringArray("destination") instance=ExtResource("18_dqsex")]
-transform = Transform3D(0.80492693, 0, 0, 0, 0.80492693, 0, 0, 0, 0.80492693, 0, 3.3456001, 0)
+transform = Transform3D(0.0117021, 0, 0.8048419, 0, 0.80492693, 0, -0.8048419, 0, 0.0117021, -10.271307, 7.6729107, -28.864317)
 destination = NodePath("../Floor2Spawn")
 
 [node name="Floor2Spawn" type="Marker3D" parent="." unique_id=244571801]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.214953, 3.4110503, 5.1233106)
 
 [node name="FlashlightPickup" parent="." unique_id=473871905 instance=ExtResource("19_7o3o1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.811482, 4.558079)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.06683, 2.7550426, 9.203935)
 
 [node name="SceneDoor" parent="." unique_id=896350413 instance=ExtResource("20_12lo1")]
-transform = Transform3D(0.009776324, 0, -0.5634677, 0, 0.5635525, 0, 0.5634677, 0, 0.009776324, 20.926783, 2.6783302, 3.3201258)
+transform = Transform3D(-2.4633662e-08, 0, -0.5635525, 0, 0.56355244, 0, 0.5635525, 0, -2.4633662e-08, 20.776781, 2.6783302, 3.1572235)
 
 [node name="Generator" type="StaticBody3D" parent="." unique_id=1174320076 node_paths=PackedStringArray("generator_mesh", "linked_door")]
 script = ExtResource("21_otdp8")
@@ -251,7 +248,7 @@ linked_door = NodePath("../GeneratorDoor")
 transform = Transform3D(0.022539794, 0, 0, 0, 0.022539794, 0, 0, 0, 0.022539794, 2.310615, 2.529203, -6.934641)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Generator" unique_id=1970251346]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.406355, 3.1631448, -6.313312)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.29134, 3.1115386, -6.8455515)
 shape = SubResource("BoxShape3D_j2rcy")
 
 [node name="EngineSound" type="AudioStreamPlayer3D" parent="Generator" unique_id=1636321165]
@@ -352,5 +349,11 @@ transform = Transform3D(0.013159529, 0, 0.99991333, 0, 1, 0, -0.99991333, 0, 0.0
 
 [node name="GroundReturnSpawn" type="Marker3D" parent="." unique_id=1487380620]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.874483, 2.334211, 3.3825362)
+
+[node name="KeypadDoor" parent="." unique_id=569381270 instance=ExtResource("24_7wmps")]
+transform = Transform3D(0.010524083, 0, 0.9999447, 0, 1, 0, -0.9999447, 0, 0.010524083, -11.099701, 1.6799064, 5.693129)
+
+[node name="KeypadLock" parent="." unique_id=765089848 instance=ExtResource("25_kr75h")]
+transform = Transform3D(-0.04147453, 0, 0.9991396, 0, 1, 0, -0.9991396, 0, -0.04147453, -10.981974, 3.591547, 3.2319603)
 
 [editable path="Models/Sketchfab_Scene6"]
