@@ -12,7 +12,7 @@ func _ready() -> void:
 		keypad_ui.unlocked.connect(_on_keypad_unlocked)
 		keypad_ui.closed.connect(_on_keypad_closed)
 		
-func get_prompt() -> String:
+func get_prompt(_player = null) -> String:
 		if is_unlocked:
 				return "Unlocked"
 		return "Press [E] to use keypad"

@@ -25,6 +25,9 @@
 [ext_resource type="AudioStream" uid="uid://xelk2b234epu" path="res://assets/freesound_community-small-diesel-generator-61728.mp3" id="23_pjaai"]
 [ext_resource type="PackedScene" uid="uid://cv5ad138uykvf" path="res://Scenes/keypad_door.tscn" id="24_7wmps"]
 [ext_resource type="PackedScene" uid="uid://cqol06wqa6dni" path="res://Scenes/keypad_lock.tscn" id="25_kr75h"]
+[ext_resource type="PackedScene" uid="uid://b4j3gaas8n7te" path="res://Scenes/energy_bar.tscn" id="26_kr75h"]
+[ext_resource type="Texture2D" uid="uid://car8dfqublrl6" path="res://assets/hha.png" id="27_m48le"]
+[ext_resource type="Texture2D" uid="uid://2ge2ei05q1m8" path="res://assets/6692.jpg" id="28_4ccmg"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3ropc"]
 albedo_color = Color(0.14767182, 0.14767179, 0.14767179, 1)
@@ -234,7 +237,7 @@ destination = NodePath("../Floor2Spawn")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.214953, 3.4110503, 5.1233106)
 
 [node name="FlashlightPickup" parent="." unique_id=473871905 instance=ExtResource("19_7o3o1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.06683, 2.7550426, 9.203935)
+transform = Transform3D(0.9965857, 0, 0.0825647, 0, 1, 0, -0.0825647, 0, 0.9965857, 10.440084, 1.6752994, 10.341492)
 
 [node name="SceneDoor" parent="." unique_id=896350413 instance=ExtResource("20_12lo1")]
 transform = Transform3D(-2.4633662e-08, 0, -0.5635525, 0, 0.56355244, 0, 0.5635525, 0, -2.4633662e-08, 20.776781, 2.6783302, 3.1572235)
@@ -353,7 +356,23 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.874483, 2.334211, 3.382536
 [node name="KeypadDoor" parent="." unique_id=569381270 instance=ExtResource("24_7wmps")]
 transform = Transform3D(0.010524083, 0, 0.9999447, 0, 1, 0, -0.9999447, 0, 0.010524083, -11.099701, 1.6799064, 5.693129)
 
-[node name="KeypadLock" parent="." unique_id=765089848 instance=ExtResource("25_kr75h")]
+[node name="KeypadLock" parent="." unique_id=765089848 node_paths=PackedStringArray("target_door") instance=ExtResource("25_kr75h")]
 transform = Transform3D(-0.04147453, 0, 0.9991396, 0, 1, 0, -0.9991396, 0, -0.04147453, -10.981974, 3.591547, 3.2319603)
+target_door = NodePath("../KeypadDoor")
+
+[node name="EnergyBar" parent="." unique_id=189296676 instance=ExtResource("26_kr75h")]
+transform = Transform3D(0.14109887, 0, -0.025586048, 0, 0.14339992, 0, 0.025586048, 0, 0.14109887, -18.910667, 2.769778, 8.867947)
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1750708220]
+transform = Transform3D(0.4152633, 0, 0, 0, 0.4152633, 0, 0, 0, 0.4152633, 0, 4.1464186, -7.8944664)
+texture = ExtResource("27_m48le")
+
+[node name="Sprite3D2" type="Sprite3D" parent="." unique_id=1210196351]
+transform = Transform3D(0.0017241028, 0, 0, 0, 0.0017241028, 0, 0, 0, 0.11608628, 0.23399013, 4.5198064, -7.8944664)
+texture = ExtResource("28_4ccmg")
+
+[node name="Sprite3D3" type="Sprite3D" parent="." unique_id=13064978]
+transform = Transform3D(0.002021363, 0, 0, 0, 0.002021363, 0, 0, 0, 0.13610123, 0.28038102, 4.3491597, -7.8944664)
+texture = ExtResource("28_4ccmg")
 
 [editable path="Models/Sketchfab_Scene6"]

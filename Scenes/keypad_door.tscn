@@ -1,19 +1,23 @@
 [gd_scene format=3 uid="uid://cv5ad138uykvf"]
 
 [ext_resource type="PackedScene" uid="uid://bsvyqrf8bir0m" path="res://assets/prison_cell_door.glb" id="1_fo3wt"]
+[ext_resource type="Script" uid="uid://cnuc27rygn36p" path="res://Scripts/keypad_door.gd" id="1_gklgo"]
+[ext_resource type="AudioStream" uid="uid://diarea6n7ybp1" path="res://assets/freesound_community-wardrobe_sliding_door_open_close_slow_metal_005-105292.mp3" id="3_rfgo1"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_gklgo"]
 size = Vector3(3.9210205, 3.019638, 0.22460938)
 
 [node name="KeypadDoor" type="Node3D" unique_id=569381270]
+script = ExtResource("1_gklgo")
 
-[node name="DoorModle" parent="." unique_id=1955927837 instance=ExtResource("1_fo3wt")]
+[node name="DoorModel" parent="." unique_id=1955927837 instance=ExtResource("1_fo3wt")]
 transform = Transform3D(1.1487808, 0, 0, 0, 1.1487808, 0, 0, 0, 1.1487808, 0, 0, 0)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="DoorModle" unique_id=1514746118]
+[node name="StaticBody3D" type="StaticBody3D" parent="DoorModel" unique_id=1514746118]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="DoorModle/StaticBody3D" unique_id=11621600]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DoorModel/StaticBody3D" unique_id=11621600]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0021362097, 1.5220718, -0.0419922)
 shape = SubResource("BoxShape3D_gklgo")
 
 [node name="OpenSound" type="AudioStreamPlayer3D" parent="." unique_id=708617851]
+stream = ExtResource("3_rfgo1")

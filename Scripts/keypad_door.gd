@@ -1,14 +1,14 @@
 extends Node3D
 
 @export var slide_height: float = 3.5
-@export var slide_duration: float = 1.5
+@export var slide_duration: float = 12.0
 
 @onready var door_model: Node3D = $DoorModel
 @onready var open_sound: AudioStreamPlayer3D = get_node_or_null("OpenSound")
 
 var is_open: bool = false
 
-func get_prompt() -> String:
+func get_prompt(_player = null) -> String:
 		if is_open:
 				return ""
 		return "Locked - Use Keypad"

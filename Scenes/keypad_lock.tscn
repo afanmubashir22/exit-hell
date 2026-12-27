@@ -1,11 +1,12 @@
 [gd_scene format=3 uid="uid://cqol06wqa6dni"]
 
 [ext_resource type="PackedScene" uid="uid://hcup3kokem7m" path="res://assets/low_poly_panel_code__keypad.glb" id="1_oa6sd"]
+[ext_resource type="Script" uid="uid://ymjwmbyautdy" path="res://Scripts/keypad_lock.gd" id="1_paow1"]
 [ext_resource type="Script" uid="uid://bgvysyeovpdjc" path="res://Scripts/keypad_ui.gd" id="2_oa6sd"]
 [ext_resource type="AudioStream" uid="uid://b7y56slmwm4fc" path="res://assets/mr_berrydev-single-keypad-beep-433456.mp3" id="3_paow1"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_614jv"]
-size = Vector3(1, 2.6942139, 2.118805)
+size = Vector3(0.69555664, 0.9270935, 0.80464554)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6s4dq"]
 bg_color = Color(0.101960786, 0.10980392, 0.1254902, 1)
@@ -23,9 +24,10 @@ corner_radius_bottom_left = 10
 bg_color = Color(0.043137256, 0.101960786, 0.07058824, 1)
 
 [node name="KeypadLock" type="StaticBody3D" unique_id=765089848]
+script = ExtResource("1_paow1")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=243754281]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.46417236, 0.55940247)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014282227, -0.12513733, 0.23231697)
 shape = SubResource("BoxShape3D_614jv")
 
 [node name="KeypadModel2" parent="." unique_id=533565459 instance=ExtResource("1_oa6sd")]
